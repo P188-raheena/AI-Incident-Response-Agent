@@ -1,4 +1,8 @@
 streamlit
 groq
 python-dotenv
+reportlab
+bcrypt
+pandas
+plotly
 requests
